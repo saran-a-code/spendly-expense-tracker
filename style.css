@@ -380,6 +380,13 @@ input:focus, select:focus { border-color: var(--primary); }
   .legend { width: 100%; }
 }
 
+/* Very small phones (e.g. 320px wide) */
+@media (max-width: 380px) {
+  .topbar-inner { flex-wrap: wrap; }
+  .cards { grid-template-columns: 1fr; }
+  .stat.balance { grid-column: auto; }
+}
+
 @media (hover: none) {
   .tx-actions { opacity: 1; }
 }
